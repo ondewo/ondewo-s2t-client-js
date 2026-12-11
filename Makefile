@@ -15,7 +15,9 @@ export
 ########################################################
 
 ONDEWO_S2T_VERSION=7.7.0
-S2T_API_GIT_BRANCH=tags/7.7.0
+# Development pin (OND235-255): ondewo-s2t-api feature/OND236-120-barge-in-cancel at e1b0b31c, which carries
+# TranscribeRequestConfig.silero = 13. Back to tags/<version> at release.
+S2T_API_GIT_BRANCH=e1b0b31cde9ff5be7c15d3a946ca83ff75c0a732
 ONDEWO_PROTO_COMPILER_GIT_BRANCH=tags/5.17.0
 ONDEWO_PROTO_COMPILER_DIR=ondewo-proto-compiler
 S2T_APIS_DIR=src/ondewo-s2t-api
